@@ -94,7 +94,7 @@ define([
         },
 
         checkQtyField: function(data, event) {
-            return /^[1-9]*$/.test(event.key);
+            return /^[0-9]$/.test(event.key) && (event.key !== '0' || Number(event.target.value) > 0);
         },
 
         getQty: function (itemId) {
